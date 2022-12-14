@@ -2,32 +2,35 @@
 Com base no planejamento no Trello foi criado um site em Wordpress.
 Inclui várias páginas das quais a página inicial com uma apresentação geral do site, pagina destinada a compra intens dos quais bilhetes, merch e ter acesso ao spotify para clientes poderem ouvir amostras de músicas de artistas. O site pode ser vestitado através desse link https://chillmusic7.wordpress.com/
 ==resume das paginas==
-==* Home Page
-log in. https://chillmusic7.wordpress.com/
+* Home Page
+!https://rocknroll.radio/shows/classic-generation/!
+https://chillmusic7.wordpress.com/
 A pagina principal do Chill Music contem um resumo da atividade do site e da empresa. Um link para 4 outaras paginas do sendo elas as paginas de oferta, sobre nós, contactos, e log in 
-==* Ofertas
+* Ofertas
+!https://cdn1.matadornetwork.com/blogs/1/2021/08/Music-festivals-2021-North-Coast-Festival-Chicago-1200x854.jpeg!
 https://chillmusic7.wordpress.com/ofertas-chill-music/
 A pagina d'ofertas inclui produtos como bilhetes com várias categorias e preços diferentes, merchandising, tal como um link para o Spotify ( esse link não serve apenas como ilustração, pois não é representativo de uma lista real no spotify) https://open.spotify.com/track/5MxNLUsfh7uzROypsoO5qe. Ou selecionar um întem é dirigido até ao carrinho de compras.
-==* Log in
+* Log in
+!https://media.resources.festicket.com/www/magazine/BestEuro_L.jpg!
 https://chillmusic7.wordpress.com/log-in/
 A pagina prmite de criar uma conta cliente.
-==* Sobre Chill
+* Sobre Chill
 https://chillmusic7.wordpress.com/sobre/
 A pagina do site é Sobre Chill Music permite ão cliente de conhecer a politica interna de Chill Music, o paragrafo tambem deixa a conhecer ações que a empresa tal como os objetivos que temem para o futuro, sendo eles por exemplo a redução dos residuos prduzidos durante os festivais, e apoiar causas sociais promovendo a egualdade.
-==* Carrinho de compras
+* Carrinho de compras
 https://chillmusic7.wordpress.com/carrinho-de-compras/
 O carrinho de compras guarda os artigos escolhidos por os clientes. Nesta versão do site a pagina do carrinho tem apenas o como um objetivo estetico.
-==* Os nossos contactos
+* Os nossos contactos
 https://chillmusic7.wordpress.com/contact/
 A pagina do site dispoe dos contactos e morada da Chill Music.
 Morada: 25 Rua de yverdon 25, Faro, Distrito de Faro, 8700-30, Portugal
 E-mail: chill.music@gmail.com
 Numero da Chill Music: 913 255 1234
 É importante notar que o Site da Chill Music tem outro contacto especial para o cliente: suporte.cliente@chill.music
-==* Tipo de Pagamento
+* Tipo de Pagamento
 https://chillmusic7.wordpress.com/tipo-de-pagamentos/
 Antes de proceder ão pagamento é necesario escolher entre duas opeções de pagamentos Multibanco ou MbWay
-==* Multibanco/ Mbway
+* Multibanco/ Mbway
 https://chillmusic7.wordpress.com/pagamento-mbway/
 https://chillmusic7.wordpress.com/pagamento/
 Os dois tipos de pagamentos dispõem das informções necesarias para concluirem a compra.
