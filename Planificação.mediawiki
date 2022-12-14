@@ -1,0 +1,17 @@
+==Planeamento de atividade==
+!https://i.pcmag.com/imagery/reviews/04C2m2ye5UfXyb5x5WWIsZ4-19..v1625759628.png!
+O planeamento de atividade foi feito no Trello e tinha como porobjetivo o de decidir um site a criar. No ambito dessa meta foi então decidido que o site ia ser o de vendas de bilhtes para Festivais. 
+Foi então criado um site em Wordpress com o maximo de objetivos defenidos pelo grupo de trabalho.
+==Objetivos defenidos no Trello==
+* Organizção
+a planificação do trabalho foi dividida em 3 partes.
+**Cliente.
+**Gerente do site.
+**Artistas.
+*Partes do cliente.
+O cliente tem que ter acesso a craiara uma conta, é necesario haver varios tipos de pagamentos para o cliente poder fazer uma compra de intens e escolher que tipo de lugar no concerto ele quere comprar, tal como ter acesso a merchandising.
+*Gerente do site.
+O gerente tem acesso ao site para pubicitar e vender ingessos para os festivais que ele organiza, os prços são escolhidos pelo o gerente e existe então varios tipos de bilhetes com prços diferentes. O gerente recebe um ativo das vendas.
+* Artistas
+os artistas tem intersse em vender merchandising, e ingressos tal como em partilhar músicas que tenham feito dando assim acesso ao site a uma opção de Spotify. 
+
