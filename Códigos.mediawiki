@@ -1,0 +1,30 @@
+==Codigos==
+Foi implementado códigos para as três categorias de utilizadores do site que planificamos. 
+** Códigos para artistas
+** Código Client
+** Código Gerente
+<img width="586" alt="Artistas" src="https://user-images.githubusercontent.com/117440611/207730086-74642039-1066-4af5-9ec3-80e9b11e0fdb.png">
+* O Código artistas
+Representa um formulario de criado para um artista criar uma data para se produzir num festival.
+Nesse formulario é necesario responser as seguintes informações 
+Nome;
+Data de produção;
+A data de produção é excolhida em relação as datas aindas dispõniveis.
+* Código Cliente
+<img width="511" alt="Cliente" src="https://user-images.githubusercontent.com/117440611/207732690-219a9e23-3ea8-4825-93d4-f561acb2c651.png">
+O codiogo cliente simula o pagamento.
+O cliente escolhe entre três metodos de pagamento disponiveis
+# MbWay
+## É então pedido número associado
+# Cartão de débito
+## É então pedido nome de titular
+##Código de segurança 
+# Cartão de crédito
+## É então pedido nome de titular
+##Código de segurança
+A cada um dos metodos permite então inserir os seus dados necesarios a boa conclusão dos pagamentos, e avisa o logo cliente de quando o seu pagamento foi efetuado com suceso.
+* Código Gerente
+<img width="511" alt="Cliente" src="https://user-images.githubusercontent.com/117440611/207735047-6725c571-edfe-4cec-bd7c-df659f86e5e7.png">
+O código que foi criado para o gerente permite de criar novos eventos, concertos ou festivais. Começa com a opeção de escolha entre essas três possibilidades. uma vez que escolheu o gerente tem que responder as perguntas colocadas como por exemplo o nome do evento, as  datas do dado evento, quem vai participar nos concertos, e uma estimativa do número de clientes esperados.
+* Ligação dos códigos.
+Os códigos são de necesidade primeira, poís completam se para começar é necesario que o gerente disponibilize enventos que esses vão atrair clientes, nesses eventos como Festivais os artistas vão se increver o que vai levar clientes a comprar bilhetes.
